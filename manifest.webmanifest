@@ -1,0 +1,2 @@
+{ "name": "Hypoteční HUB", "short_name": "HUB", "lang": "cs", "start_url": "./", "display": "standalone", "background_color": "#F3F5F7", "theme_color": "#0B2F3A",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }] }
